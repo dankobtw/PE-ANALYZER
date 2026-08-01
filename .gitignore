@@ -1,0 +1,9 @@
+# Compiled binaries
+*.exe
+*.o
+*.obj
+
+# Editor/IDE
+.vs/
+.vscode/
+*.user
